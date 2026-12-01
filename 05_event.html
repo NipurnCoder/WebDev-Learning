@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- phone -->
+    <style>
+        /* h3{
+            text-transform: capitalize;
+        } */
+
+        *{
+            margin: 0;
+            padding: 0;
+            padding-top: 10px;
+            padding-left: 10px;
+            box-sizing: border-box;
+            font-family: "Gilroy";
+            /* color: rgb(1, 29, 56); */
+        }
+
+        html,
+        body{
+            width: 100%;
+            height: 100%;
+            /* background-color: rgb(162, 85, 85); */
+        }
+
+        /* mian body of window */
+        body{
+            
+            /* background-color: rgb(24, 23, 55);
+            color: white; */
+
+            /* THEME PREFERENCE */
+            margin: 0;
+            font-family: "Helvetica Now Display", Arial, Helvetica, sans-serif;
+            transition: 
+                background-color 0.3s ease,
+                color 0.3s ease;
+        }
+
+        /*MOUSE-OVER: it hiddent the scroll bars from left & right */
+        /* body{ 
+            position: relative;
+            overflow: hidden; */
+            /* padding: 30px; /* for Bubbling + toggle */
+        /* }  */
+
+
+        /* #main{ */
+
+            /* for file btn */
+            /* padding: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center; */
+
+
+            /* also for card forming */
+            /* padding: 60px;
+            width: 100%;
+            height: 100%;
+            background-color: rgb(24, 23, 23); */
+
+
+            /* BUBBLING */
+            /* width: 100%;
+            height: 100%;
+            background-color: #2a2626; */
+
+        /* } */
+
+        /* BUBBLING */
+         /* #nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            width: 100%;
+            height: 100px;
+            background-color: #444;
+        }
+        a {
+            color : white !important;
+        }
+        button {
+            padding: 12px 22px;
+            background-color: red;
+            border-radius: 10px;
+            border: none;
+            font-weight: 600;
+            font-size: 20px;
+        } */
+
+        /* CHANGE KEY TEXT */
+        /* h1{
+            text-transform: capitalize;
+            color: #ecf008;
+            font-size: 10rem;
+            font-weight: 600;
+            letter-spacing: -1rem;
+            user-select: none;
+
+        } */
+
+        /* input{ */
+            /* for file btn setup: use none to use our customized btn */
+            /* display: none; */
+
+
+            /* for card forming: use in block format in vertical*/
+            /* display: block;
+        } */
+
+        /* for customized file btn */
+        /* #btn{
+            padding: 12px 22px;
+            background-color: rgb(30, 168, 58);
+            color: white;
+            font-weight: 600;
+            border-radius: 5px;
+        }
+        #main #btn:hover{
+            background-color: darkgreen;
+        } */
+
+        
+        /* Card Forming */
+        /* .card {
+            max-width: 300px;
+            color: #fff;    
+            margin-top: 40px;
+            border-radius: 10px;
+            display: inline-block;
+            padding: 20px;
+            border: 3px solid#ebe6e6;
+        }
+        .profile {
+            width: 50px;
+            height: 50px;
+            background-color: red;
+            border-radius: 50%;
+            margin-bottom: 7px;
+            overflow: hidden;
+        }
+        .profile img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .card h5{
+            margin-top: 3px;
+        }
+        .card p {
+            font-size: 12px;
+            margin-top: 10px;
+        } */
+
+
+        /* MOUSEOVER */
+        /* #abcd{
+            position: absolute;
+            transition: cubic-bezier(0.19, 1, 0.22, 1) 2s; 
+            width: 200px;
+            height: 200px;
+            border-radius: 200px;
+            background-color: rgb(129, 9, 9);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .lt{
+            text-decoration: line-through;
+        } */
+
+        /* CAPTURING */
+        /* .a{
+            width: 80%;
+            height: 80%;
+            background-color: rgb(17, 17, 109);
+        }
+        .b{
+            width: 80%;
+            height: 80%;
+            background-color: #444;
+        }
+        .c{
+            width: 80%;
+            height: 80%;
+            background-color: rgb(19, 84, 84);
+        } */
+
+        /* FORM & VALIDATION */
+        /* small{
+            color: red;
+            font-size: 12px;
+        }
+        #hide{
+            display: none;
+        } */
+
+
+        /* DOWNLOADING */
+        /* .glass-card {
+            width: 300px;
+            padding: 20px;
+            background: #242323;
+            border-radius: 20px;
+            color: white;
+        }
+        .glass-card h2 {
+            text-align: center;
+        }
+        .progress-bar {
+            width: 100%;
+            height: 10px;
+            background: #4b05ee;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .percent {
+            color: white;
+            text-align: center;
+            margin-top: 10px;
+            font-size: 18px;
+        } */
+
+
+        /* THEME PREFERENCE */
+        :root{
+            --bg-light: #ffffff;
+            --text-light: #1a1a1a;
+
+            --bg-dark: #1e1e1e;
+            --text-dark: #f5f5f5;
+        }
+
+        body.light{
+            background-color: var(--bg-light);
+            color: var(--text-light);
+        }
+
+        body.dark{
+            background-color: var(--bg-dark);
+            color: var(--text-dark);
+        }
+        .container{
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        button{
+            margin-top: 20px;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 6px;
+            background-color: #999;
+            color: #fff;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <!-- Select device option -->
+    <!-- <input type="text" placeholder="name">
+    <h3 id="Device">Select Your Device</h3>
+    <select>
+        <option selected disabled>Choose Your Device</option>
+        <option value="samsung">Galaxy</option>
+        <option value="mi">Xiomi</option>
+        <option value="Apple">iPhone</option>
+        <option value="Oppo">Oppo A31</option>
+    </select> -->
+
+
+    <!-- <div id = "abcd"> for MOUSEOVER -->
+    <!-- <div id = "main"> -->
+
+        <!-- change key text -->
+        <!-- <h1>A</h1>  -->
+
+
+        <!-- custom file btn -->
+        <!-- <input id="fileinp" type="file">
+        <div id="btn">
+            Upload File
+        </div> -->
+
+
+        <!-- card forming -->
+         <!-- <form action="">
+            <input type="text" placeholder="profile pic">
+            <input type="text" placeholder="name">
+            <input type="text" placeholder="occupation">
+            <input type="text" placeholder="info">
+            <input type="submit">
+        </form> -->
+    
+        <!-- create card by html-css -->
+        <!-- <div class="card">
+            <div class="profile">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZwn12BKHMzoVJLoe3x7d0OX1Z2OqvXNjFCeEqx3BI0A&s=10" alt="">
+            </div>
+            <h3>NIPURN</h3>
+            <h5>Creative Coder</h5>
+            <p>Lorem ipsum dolor sit amet, consectetur 
+                adipisicing elit. Nostrum, ipsam!</p>
+        </div> -->
+
+
+        <!-- BUBBLING -->
+        <!-- <div id = "nav">
+            <a href="">Home</a>
+            <a href="">About</a>
+            <button>Click and Follow</button>
+        </div> -->
+    <!-- </div> -->
+
+    <!-- BUBBLING + TOGGLE -->
+        <!-- <ul> -->
+            <!-- <li style="text-decoration: line-through;">apple</li> it cut the text -->
+            <!-- <li>guava</li>
+            <li>grapes</li>
+            <li>banana</li>
+            <li>mango</li>
+        </ul> -->
+
+
+    <!-- CPATURING     -->
+     <!-- <div class="a">
+        <div class="b">
+            <div class="c">
+                <button>Click Me!</button>
+            </div>
+        </div>
+     </div> -->
+
+
+    <!-- LIVE CHARACTER COUNTER : keep changing part write in span tag-->
+     <!-- <input type="text" placeholder="Write anything">
+     <h1>Total characters : <span>20</span></h1>  -->
+
+
+    <!-- FORM & VALIDATION -->
+     <!-- <form>  -->
+        <!-- in <form> tag 'autocomplete="off' remove the auto-fill suggetion -->
+        <!-- <input required minlength="3" maxlength="10" id="name" placeholder="name">   Inline-validation: showing error msg conditionally -->
+        <!-- <input id="name" placeholder="name">
+        <div id="hide">
+            <br>
+            <small>your name should be greater than 2 char</small>
+        </div>
+        <br><br>
+        <input type="email" placeholder="email">
+        <br><br> -->
+        <!-- <input pattern="[a-z]{3,8}" required type="password" placeholder="password">    Password-Validation: 3 se 8 size tk llikh skte -->
+        <!-- <input type="password" placeholder="password">
+        <br><br>
+        <select>
+            <option value="male">male</option>
+            <option value="female">female</option>
+            <option value="others">others</option>
+        </select>
+        <br><br>
+        <textarea placeholder="Tell us about you..."></textarea>
+        <br><br>
+        <input type="submit">
+     </form> -->
+
+    
+    <!-- DOWNLOADING -->
+     <!-- <div>
+        <div class="glass-card">
+            <h2>Downloading...</h2>
+            <br>
+            <div class="progress-bar" id="progressBar"></div>
+            <div class="percent" id="percentText">0%</div>
+        </div> -->
+        <!-- <div class="percent" id="percentText">0%</div> -->
+     <!-- </div> -->
+
+
+     <!-- THEME PREFERENCE -->
+
+        <div class="container">
+            <h1>Theme Preference</h1>
+            <button id="toggleTheme">Toggle Theme</button>
+        </div>
+        
+    
+
+
+    <script src="05_eventListener.js"></script>
+
+</body>
+</html>
+
