@@ -50,8 +50,9 @@ Web-Development/
 ├── 01_HTML/
 ├── 02_CSS/
 ├── 03_JavaScript/
-├── 04_Projects/
-├── 05_React/
+├── 04_DOM/
+├── 05_Projects/
+├── 06_React/
 └── README.md
 ```
 
