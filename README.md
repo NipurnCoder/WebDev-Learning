@@ -29,10 +29,10 @@ Instead of uploading everything at once, I will push my daily learning, practice
 
 ## 📚 Learning Roadmap
 
-- [ ] HTML Fundamentals
-- [ ] CSS Fundamentals
+- [x] HTML Fundamentals
+- [x] CSS Fundamentals
 - [ ] Advanced CSS
-- [ ] JavaScript Fundamentals
+- [x] JavaScript Fundamentals
 - [ ] DOM Manipulation
 - [ ] JavaScript Projects
 - [ ] Responsive Web Design
