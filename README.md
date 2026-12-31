@@ -33,7 +33,7 @@ Instead of uploading everything at once, I will push my daily learning, practice
 - [x] CSS Fundamentals
 - [ ] Advanced CSS
 - [x] JavaScript Fundamentals
-- [ ] DOM Manipulation
+- [x] DOM Manipulation
 - [ ] JavaScript Projects
 - [ ] Responsive Web Design
 - [ ] React.js
