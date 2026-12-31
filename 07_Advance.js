@@ -61,6 +61,7 @@ f2();
 
 
 //CLOSURES 
+
 //closers hote h functions jo ki kisi parent function ke andar ho aur andar waala function return ho raha ho, and returning fnc use kare, parent fnc ka koi variable
 //by this we can privated the variables ans also reduse the global polution (no. of variables made)
 function clo(){
@@ -91,7 +92,9 @@ let fc2 = countForMe(); // it has its own v
 fc2(); //1
 fc2(); //2
 
+
 //ENCAPSULATION 
+
 function clickLimiter(){
     let click = 0;      //private variable not change outside fnc
     return function(){
